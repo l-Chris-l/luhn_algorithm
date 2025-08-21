@@ -9,7 +9,7 @@ def verify_card_number(card_number):
     even_digits = card_number_reversed[1::2]
     for digit in even_digits:
         number = int(digit) * 2
-        if number == 10:
+        if number >= 10:
             number = (number // 10) + (number % 10)
         sum_of_even_numbers += number
     
